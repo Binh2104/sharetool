@@ -1,0 +1,35 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+*.lnk
+__pycache__/
+*.pyc
+.env*
+!.env.example
+
+# AI Studio workspace & uploaded attachments
+.aistudio/
+public/assets/aistudio/
+
+# Local private voices, local characters, local publish bridge & Remotion bundle
+local-voices/*
+!local-voices/voices.example.json
+local-characters/*
+!local-characters/characters.example.json
+local-music/*
+local-publish/
+.remotion-bundle/
+
+# Runtime generated media & cache
+projects/
+projects/*/audio/
+projects/*/cache/
+projects/*/renders/
+projects/*/exports/
+projects/*/*.mp4
+projects/*/*.webm
+projects/*/*.wav
+projects/*/*.srt
